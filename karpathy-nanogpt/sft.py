@@ -42,7 +42,7 @@ from rich.progress import (
 )
 from rich.table import Table
 
-from dataset import EXAMPLES, format_example, question_prefix_len, ANSWER_PREFIX
+from nanogpt.dataset import EXAMPLES, format_example, question_prefix_len, ANSWER_PREFIX
 
 # ---------------------------------------------------------------------------
 # Console + logger

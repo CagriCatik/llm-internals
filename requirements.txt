@@ -1,7 +1,7 @@
-# PyTorch must be installed separately with the correct CUDA index URL.
-# For NVIDIA GPU (CUDA 12.6):
-#   pip install torch --index-url https://download.pytorch.org/whl/cu126
-# For CPU only:
-#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+--index-url https://pypi.org/simple
+--extra-index-url https://download.pytorch.org/whl/cu128
 
-rich>=13.0.0
+torch
+numpy
+requests
+tiktoken

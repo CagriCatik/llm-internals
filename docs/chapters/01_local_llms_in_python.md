@@ -6,8 +6,7 @@
 
 This chapter demonstrates that a functional, chat-capable LLM can run entirely on a
 consumer laptop using Python and PyTorch — no cloud API, no special hardware required
-for small models. It introduces the tools involved: PyTorch, Chainlit, and the speaker's
-own from-scratch LLM implementation.
+for small models. It introduces the tools involved: PyTorch, Chainlit, and a from-scratch LLM implementation.
 
 ---
 
@@ -15,8 +14,7 @@ own from-scratch LLM implementation.
 
 ### Small but capable models
 
-The demo uses a very small LLM (from the speaker's "Build a Reasoning Model from
-Scratch" repository). Small here means something in the range of tens of millions to a
+The demo uses a very small LLM (from the "Build a Reasoning Model from Scratch" repository). Small here means something in the range of tens of millions to a
 few hundred million parameters — small enough to run quickly on a CPU or integrated GPU.
 The model is described as "100% Python/PyTorch" which GitHub classifies as 100% Python
 because PyTorch is a Python library (even though under the hood it calls C++ and CUDA).
@@ -39,9 +37,8 @@ tokenization, model forward pass, and sampling.
 
 ### TypeScript mention
 
-The speaker notes that the interface uses Python and TypeScript. Chainlit's web frontend
-is built in TypeScript/React, but from the developer's perspective, only the Python API
-matters.
+The interface uses Python and TypeScript. Chainlit's web frontend is built in
+TypeScript/React, but from the developer's perspective, only the Python API matters.
 
 ---
 
@@ -68,12 +65,10 @@ tokens/second on a modern CPU.
 
 ## Code Walkthrough
 
-No code file is provided in the chapter transcript. The speaker references a demo running
-live but does not show source code in this segment.
-
-The referenced project is described as coming from the "Build a Reasoning Model from
-Scratch" repository (Sebastian Raschka's public GitHub). A minimal local inference loop
-in that style would look like this:
+No code is provided in this chapter. The demo runs live but source code is not shown
+directly. The referenced project is the ["Build a Reasoning Model from Scratch"](https://github.com/rasbt/reasoning-from-scratch) repository
+(Sebastian Raschka's public GitHub). A minimal local inference loop in that style looks
+like this:
 
 ```python
 import torch

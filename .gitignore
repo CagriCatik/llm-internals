@@ -31,8 +31,8 @@ desktop.ini
 *~
 
 # Jupyter
-.ipynb_checkpoints/
-*.ipynb
+#.ipynb_checkpoints/
+#*.ipynb
 
 # Logs
 *.log
